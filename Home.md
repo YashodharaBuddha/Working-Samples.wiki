@@ -8,4 +8,3 @@ creation of table:
 |1|2|3|
 --- | --- | ---
 creation of figure:
-
