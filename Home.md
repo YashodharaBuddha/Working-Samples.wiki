@@ -7,4 +7,9 @@ creation of table:
 --- | --- | ---
 |1|2|3|
 --- | --- | ---
+
+
 creation of figure:
+
+
+![pic of a rose](https://github.com/YashodharaBuddha/Working-Samples/blob/main/rose-165819__340.jpg)
